@@ -15,7 +15,7 @@ network function takes in arguments (L2,n,rate, layers)
  -n must be a positive integer and layers must be a list of positive integers
  -Outputs a network trained for n iterations with the specified number of hidden layers
  - The input vector length and output are fixed vales of 31 and 1 respectively
- - Networks generated from this function can be used in the follow functions
+ - Networks generated from this function can be used in the following functions
    
 draw_network function takes in argument v, where v is a network generated from the network function
  -draws network using matplotlib
