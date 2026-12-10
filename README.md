@@ -11,9 +11,9 @@ Ensure you have extracted the 2 zip files given
 Functions in the custom creator:
 
 network function takes in arguments (L2,n,rate, layers) 
- -L2 and rate arguments must be floats with values greater than 0 but less than 1
- -n must be a positive integer and layers must be a list of positive integers
- -Outputs a network trained for n iterations with the specified number of hidden layers
+ - L2 and rate arguments must be floats with values greater than 0 but less than 1
+ - n must be a positive integer and layers must be a list of positive integers
+ - Outputs a network trained for n iterations with the specified number of hidden layers
  - The input vector length and output are fixed vales of 31 and 1 respectively
  - Networks generated from this function can be used in the following functions
    
