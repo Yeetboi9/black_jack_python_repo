@@ -7,7 +7,7 @@ All code is written by me with no assistance with AI.
 Pr-requisites:
 Ensure you have the NumPy, Matplotlib and Pandas packages installed
 Ensure you have extracted the 2 zip files given
-
+Import the naive_network_custom_creator file, preferably as nncc
 Functions in the custom creator:
 
 network function takes in arguments (L2 ,n ,rate ,layers ) 
