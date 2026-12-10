@@ -6,7 +6,7 @@ All code is written by me with no assistance with AI.
 
 Pr-requisites:
 Ensure you have the NumPy, Matplotlib and Pandas packages installed
-Ensure your workspace has access to the 2 csv's given
+Ensure you have extracted the 2 zip files given
 
 Functions in the custom creator:
 
